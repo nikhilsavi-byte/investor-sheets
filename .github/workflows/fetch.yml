@@ -1,0 +1,48 @@
+name: Fetch investor sheets
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour, at 17 minutes past
+  workflow_dispatch:        # adds a "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the 8 sheets as CSV
+        run: |
+          mkdir -p sheets
+          while IFS=: read -r key id; do
+            [ -z "$key" ] && continue
+            url="https://docs.google.com/spreadsheets/d/$id/export?format=csv"
+            if curl -sSfL -m 180 -o "sheets/$key.tmp" "$url" && head -1 "sheets/$key.tmp" | grep -q '^Tweet'; then
+              mv "sheets/$key.tmp" "sheets/$key.csv"
+              echo "OK   $key"
+            else
+              rm -f "sheets/$key.tmp"
+              echo "::warning::Could not read the $key sheet; keeping the previous copy"
+            fi
+          done <<'EOF'
+          prabin:1BAebHJOY2uBF46uUf6AgEoR-5Mw1cnBSy99ITFFMasE
+          shami:10raz2JNIPKPkRUCKrVch_KMtScSf6cukT9dngMLqFCc
+          rupak:1cpLgJsoP6MPOrl9yVnuFsbasQcgLQYxw4iRdApTFX3U
+          investindia:1Pk4n0eo4wPuCo_MQCxRrBvmRTCYtFhH3NMp-ChHLzpE
+          suresh:1myWtj4gRfVbtnbjE1B2N4mj3gEclcYxE2nSOKry4wCY
+          equityvalue:12XViFGPHqjkxAxr76FLjBLS4RLvP_w53UzfSLzwVijM
+          bhartiy:1pfjtdPO177jGH6a_c_TSpOHu8ptBZ_A2SF5uPwEpTSI
+          alpha:1eeACltJOVJPo_-g5W9qgXCtQ4z2WCxuPpXh3wE2BfXg
+          EOF
+          date -u +%Y-%m-%dT%H:%M:%SZ > sheets/fetched_at.txt
+
+      - name: Save to the repository
+        run: |
+          git config user.name "sheet-bot"
+          git config user.email "sheet-bot@users.noreply.github.com"
+          git add sheets
+          git diff --cached --quiet || git commit -m "Update sheets"
+          git push
