@@ -1,4 +1,53 @@
 Tweet,Link,Time
+"@SureshKBN : RT @gaze_observer: CERT-In Sounds Quantum Alarm: Cybersecurity Agency Asks Firms Handling Sensitive Data to Assess Exposure and Draw Up Time-Bound Upgrade Plans with a Four-Phase Roadmap to Quantum-Safe Encryption
+
+Core Theme 
+CERT-In has put India's organisations on notice with a ""critical"" advisory to inventory their encryption find systems relying on RSA Diffie-Hellman and elliptic curve methods and migrate to quantum-safe cryptography in four phases starting with public-facing systems and ending with legacy equipment as AI's growing ability to spot weaknesses and the looming quantum threat make waiting a risk.
+
+The Advisory: What CERT-In Said
+India's cybersecurity response agency asked organisations to identify weaknesses in their existing encryption systems and draw up time-bound plans to upgrade them
+
+Warning: advances in artificial intelligence and quantum computing could put sensitive data at risk
+
+Advisory released on Friday with a ""critical"" severity rating
+
+Concern is that quantum computers could potentially break encryption methods widely used to protect financial transactions corporate records and personal data
+
+Companies particularly those running critical infrastructure or handling sensitive information must assess their exposure and begin planning the transition to post-quantum cryptography (quantum-safe encryption)
+
+Follows the US National Security Agency's directive last week asking organisations to accelerate their move to stronger encryption
+
+Eight major tech companies backed the push: Amazon Anthropic Apple Cloudflare Google Microsoft OpenAI and Oracle
+
+What Organisations Must Do
+CERT-In flagged the growing ability of AI to identify weaknesses in existing encryption systems
+
+Maintain a complete inventory of encryption systems including methods digital certificates security keys and protocols used across networks
+
+Identify systems relying on vulnerable methods such as Rivest-Shamir-Adleman (RSA) Diffie-Hellman and Elliptic Curve Cryptography
+
+Ensure technology is upgraded to newer encryption methods work with vendors to assess readiness and test new systems for compatibility performance and security before large-scale adoption
+
+Continuously monitor risks and reassess security as technology evolves
+
+Safety Roadmap: Four-Phase Transition
+Phase 1: Public-facing systems such as websites customer portals and mobile apps that store personal financial and business data
+
+Phase 2: Companies' internal security systems digital certificates and software security
+
+Phase 3: Core business databases and systems used to connect with business partners and suppliers
+
+Phase 4: Legacy systems; older systems and equipment that cannot be upgraded immediately will be covered in the final phase
+
+Specific Guidance for Website and Certificate Operators
+Website operators hosting providers and digital certificate authorities have separately been asked to move website and server keys away from older encryption methods upgrade security systems and adopt newer protections wherever available
+
+Where the recommended newer protection cannot yet be deployed CERT-In has suggested an interim security measure
+
+Background: Earlier Roadmap
+The advisory refers to a white paper published by CERT-In with SISA a cybersecurity company specialising in digital security and data protection in July 2025
+
+The paper outlined a roadmap for quantum preparedness including identifying encryption systems assessing the risk of stolen data being decrypted in the future and gradually moving to newer encryption methods",https://ift.tt/7hKCHyr,December 6 2026 at 03:16PM
 @SureshKBN : Damn https://t.co/duJnXMKwte,https://ift.tt/ECgsZO4,December 6 2026 at 09:40AM
 @SureshKBN : I follow and unfollow people quite frequently based on my evolving interests and the subjects I want to explore. Nothing personal so please don't read too much into it.,https://ift.tt/5ceJqx1,December 6 2026 at 07:51AM
 "@SureshKBN : Anthropic and OpenAI independently discovered cryptographic weaknesses while testing unreleased AI models.
