@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Download the 8 sheets as CSV
+      - name: Download the investor sheets as CSV
         run: |
           mkdir -p sheets
           while IFS=: read -r key id; do
@@ -36,6 +36,8 @@ jobs:
           equityvalue:12XViFGPHqjkxAxr76FLjBLS4RLvP_w53UzfSLzwVijM
           bhartiy:1pfjtdPO177jGH6a_c_TSpOHu8ptBZ_A2SF5uPwEpTSI
           alpha:1eeACltJOVJPo_-g5W9qgXCtQ4z2WCxuPpXh3wE2BfXg
+          partha:14_ZqZRKxlWiLQ33HnbaBpqmj8EkAjOcm2eJA_hyqkYg
+          yash:1MIcmpEP3AthfqhpPeCYll0taRmTk1jP7ieM758htGtA
           EOF
           date -u +%Y-%m-%dT%H:%M:%SZ > sheets/fetched_at.txt
 
