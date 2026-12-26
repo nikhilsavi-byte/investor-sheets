@@ -38,6 +38,9 @@ jobs:
           alpha:1eeACltJOVJPo_-g5W9qgXCtQ4z2WCxuPpXh3wE2BfXg
           partha:14_ZqZRKxlWiLQ33HnbaBpqmj8EkAjOcm2eJA_hyqkYg
           yash:1MIcmpEP3AthfqhpPeCYll0taRmTk1jP7ieM758htGtA
+          chikou:1Bo64m5Pecm3vcDFJyvkZd1ypdVaVzqZPnVSV5Wi9nk8
+          salman:15GXZOHSz3X40mpvvdePA-k6mOs_WICJEgLBpCCjnhuo
+          sreedhar:1wKM_5LG4eHdDiz9PxYsJ2WEgEW4VuYjvGjUsy2C-GbI
           EOF
           date -u +%Y-%m-%dT%H:%M:%SZ > sheets/fetched_at.txt
 
